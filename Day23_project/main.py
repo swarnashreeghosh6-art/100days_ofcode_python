@@ -50,6 +50,7 @@ while game_on:
 
     if player.ycor()>=250:
         passes.append(1)
+        scoreboard.level(len(passes))
         player.goto(0,-280)
         speed+=len(passes)*increment
 
